@@ -87,7 +87,13 @@ Com o ambiente devidamente ativado, instale todos os pacotes necessários de uma
 pip install -r requirements.txt
 ```
 
-> ⚠️ **Nota Geográfica:** É necessário possuir o arquivo GeoJSON da malha municipal do Brasil (`BR_Municipios_2022.geojson`) salvo em `data/spatial/` para o correto cruzamento e acoplamento dos dados epidemiológicos.
+> ⚠️ **Atenção: Malha Territorial Necessária** > 
+> Devido ao limite de tamanho do GitHub para arquivos grandes, a malha municipal do Brasil (GeoJSON de ~620MB) não está inclusa diretamente neste repositório, mas é indispensável para o acoplamento dos dados.
+> 
+> 📥 **[CLIQUE AQUI PARA BAIXAR O GEOJSON NO GOOGLE DRIVE](https://drive.google.com/file/d/1TtN9x56-EzLsVfoM3cNhsDVkN3ZQxhPO/view?usp=sharing)**
+> 
+> Após realizar o download, certifique-se de salvar o arquivo exato na seguinte pasta do projeto:
+> `data/spatial/BR_Municipios_2022.geojson`
 
 ### 2. Inicializando o Servidor Web
 
