@@ -1,0 +1,8 @@
+# Ambiente Virtual
+venv/
+__pycache__/
+
+# Dados baixados (O usuário final deve rodar o código para baixar os seus próprios)
+data/raw/
+data/processed/
+data/spatial/
